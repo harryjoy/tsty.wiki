@@ -1,4 +1,4 @@
-Database engine for Tsty is completely configurable/replaceable. Tsty by default comes with MongoDB implementation but that is completely replaceable by any other database implementation of your choice.
+Database engine for Tsty is completely configurable/replaceable. Tsty by default comes with MongoDB implementation but it is completely replaceable by any other database implementation of your choice.
 
 Following are steps to implement DB engine/service for other databases:
 
