@@ -7,7 +7,8 @@ Following are steps to register an application initializer:
 3. Register or add your handler to the list of initializers for the application.
 
 # AppInitializer
-This is the class that lets to add new initializers for the application and call their initialize method on startup.
+This is the class that lets to add new initializers for the application and call their initialize method on startup. Instance of this class is available as `App.initializer` to access in your implementation.
+
 ## Methods
 ### addInitializer
 ```typescript
